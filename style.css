@@ -1,0 +1,49 @@
+*{
+    margin: 0px;
+    font-family:'Segoe UI';
+}
+
+.navbar{
+
+    
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    background-color: blue;
+    align-items: center;
+
+}
+.c-navbar a{
+    padding:5px ;
+    color: white;
+    text-decoration: none;
+}
+.logo{
+    height: 60px;
+}
+.logo-parent {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.parent-logo{
+    display: flex;
+    align-items:center;
+}
+.header{
+    border: 1px solid black;
+    height: 50 0px;
+  background-image: url(SCHOOL\ \(1\)png);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.child-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  align-items: center;
+  flex-direction: column;
+}
